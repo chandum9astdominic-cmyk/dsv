@@ -30,7 +30,7 @@ The CSV is not a water-quality dataset. The water-potability and India-affected-
 | 4 | Trend visualization | Yearly line chart for one selected SDG series; highest/lowest annual mean |
 | 5 | Subplots and GridSpec | Four-panel dashboard: value histogram, country comparison, yearly trend and record counts |
 | 6 | Scatter, bubble and correlation | Year vs value scatter; bubble size for country coverage; correlation heatmap of yearly summaries |
-| 7 | Boxplot and violin plot | Distribution of values across frequently reported SDG series |
+| 7 | Boxplot and violin plot | Compare observation distributions across available demographic groups (such as age) within a selected SDG series |
 | 8 | Heatmap, pairplot and KDE | Correlations and pairwise patterns across overlapping SDG series; KDE for one series |
 | 9 | Barplot and boxplot | Country comparison for the latest year of a selected series; distribution across series |
 | 10 | Folium and GeoJSON | Country choropleth for the selected series and latest year |

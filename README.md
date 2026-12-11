@@ -65,7 +65,7 @@ python sdg10_analysis.py
 Focus on a particular SDG series:
 
 ```bash
-python sdg10_analysis.py --series 10_4_1_SG_INEQ_INC
+python sdg10_analysis.py --series 10_4_1_OECD
 ```
 
 Skip maps:
